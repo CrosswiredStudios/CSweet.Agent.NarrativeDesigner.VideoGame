@@ -10,7 +10,7 @@ public sealed class SpecialistAgent : VideoGameSpecialistAgentBase
     internal const int DefaultOutputTokens = 128_000;
     private const int MinimumOutputTokens = 1_000;
     public override string AgentId => "com.csweet.video-game-narrative-designer";
-    public override string Version => "3.2.0";
+    public override string Version => "3.2.1";
     protected override AgentConfigurationBuilder Configure(AgentConfigurationBuilder builder) =>
         base.Configure(builder)
             .Number("maxContextWindowTokens", "Maximum context-window tokens", required: true,
@@ -37,5 +37,4 @@ public sealed class SpecialistAgent : VideoGameSpecialistAgentBase
     protected override string RoleKey => "narrative-designer";
     protected override string ArtifactTypeKey => "video-game.narrative-bible.v1";
     protected override string RolePrompt => CSweet.Agent.SDK.DeliveryInstructions.Overview + "\n" + "Own world, story structure, characters, dialogue, narrative systems, state tracking, and implementation specifications. Align narrative choices to gameplay without taking ownership of level or systems design.";
-    protected override IReadOnlyList<string> RequiredSections => ["Narrative Pillars", "World", "Characters", "Story Structure", "Dialogue", "Narrative Systems", "Implementation Specification"];
 }
