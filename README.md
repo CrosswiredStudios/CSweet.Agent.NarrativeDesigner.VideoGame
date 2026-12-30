@@ -1,5 +1,7 @@
 # Video Game Narrative Designer
 
+[Version 3.3.0](releases/3.3.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 Owns world, story, characters, dialogue, narrative systems, and implementation specifications.
 
 ## Contract
